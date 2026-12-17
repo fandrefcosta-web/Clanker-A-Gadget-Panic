@@ -1,0 +1,62 @@
+{
+ "screenScale": 2,
+ "layers": {
+  "bg_sky": [
+   480,
+   270
+  ],
+  "bg_fuji": [
+   340,
+   150
+  ],
+  "bg_tokyo_tower": [
+   80,
+   212
+  ],
+  "bg_city": [
+   480,
+   96
+  ],
+  "bg_hills": [
+   480,
+   60
+  ],
+  "bg_pagoda": [
+   70,
+   96
+  ],
+  "bg_cloud_0": [
+   70,
+   22
+  ],
+  "bg_cloud_1": [
+   54,
+   18
+  ],
+  "bg_cloud_2": [
+   90,
+   26
+  ],
+  "bg_cloud_3": [
+   60,
+   18
+  ],
+  "bg_city_far": [
+   480,
+   124
+  ],
+  "bg_mid": [
+   640,
+   140
+  ]
+ },
+ "parallax": {
+  "bg_sky": 0,
+  "bg_cloud": 0.03,
+  "bg_fuji": 0.025,
+  "bg_tokyo_tower": 0.05,
+  "bg_city": 0.18,
+  "bg_pagoda": 0.3,
+  "bg_hills": 0.42
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "cell": [
+  96,
+  88
+ ],
+ "anchorFeet": [
+  48,
+  87
+ ],
+ "screenScale": 2,
+ "facing": "left",
+ "hitboxArt": [
+  42,
+  63
+ ],
+ "animations": {
+  "idle": {
+   "row": 0,
+   "frames": 2
+  },
+  "walk": {
+   "row": 1,
+   "frames": 4
+  },
+  "shoot": {
+   "row": 2,
+   "frames": 2
+  },
+  "dispense": {
+   "row": 3,
+   "frames": 2
+  },
+  "telegraph": {
+   "row": 4,
+   "frames": 2
+  },
+  "charge": {
+   "row": 5,
+   "frames": 2
+  },
+  "dizzy": {
+   "row": 6,
+   "frames": 2
+  },
+  "crouch": {
+   "row": 7,
+   "frames": 1
+  },
+  "leap": {
+   "row": 8,
+   "frames": 1
+  },
+  "hurt": {
+   "row": 9,
+   "frames": 1
+  },
+  "defeat": {
+   "row": 10,
+   "frames": 2
+  }
+ }
+}

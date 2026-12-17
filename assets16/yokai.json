@@ -1,0 +1,77 @@
+{
+ "cell": [
+  40,
+  40
+ ],
+ "anchorFeet": [
+  20,
+  39
+ ],
+ "screenScale": 2,
+ "animations": {
+  "tanuki_walk": {
+   "row": 0,
+   "frames": 4
+  },
+  "tanuki_throw": {
+   "row": 1,
+   "frames": 2
+  },
+  "tanuki_hurt": {
+   "row": 2,
+   "frames": 1
+  },
+  "kappa_idle": {
+   "row": 3,
+   "frames": 2
+  },
+  "kappa_hop": {
+   "row": 4,
+   "frames": 2
+  },
+  "kappa_throw": {
+   "row": 5,
+   "frames": 2
+  },
+  "kappa_hurt": {
+   "row": 6,
+   "frames": 1
+  },
+  "oni_red_walk": {
+   "row": 7,
+   "frames": 4
+  },
+  "oni_red_attack": {
+   "row": 8,
+   "frames": 3
+  },
+  "oni_red_hurt": {
+   "row": 9,
+   "frames": 1
+  },
+  "oni_blue_walk": {
+   "row": 10,
+   "frames": 4
+  },
+  "oni_blue_attack": {
+   "row": 11,
+   "frames": 3
+  },
+  "oni_blue_hurt": {
+   "row": 12,
+   "frames": 1
+  },
+  "karakasa_float": {
+   "row": 13,
+   "frames": 4
+  },
+  "karakasa_attack": {
+   "row": 14,
+   "frames": 2
+  },
+  "karakasa_hurt": {
+   "row": 15,
+   "frames": 1
+  }
+ }
+}

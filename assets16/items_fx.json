@@ -1,0 +1,78 @@
+{
+ "cell": [
+  24,
+  24
+ ],
+ "screenScale": 2,
+ "rows": {
+  "yen5_spin": {
+   "y": 0,
+   "frames": 6
+  },
+  "yen50_spin": {
+   "y": 24,
+   "frames": 6
+  },
+  "pickups": {
+   "y": 48,
+   "frames": 3
+  },
+  "shot_blaster": {
+   "y": 72,
+   "frames": 2
+  },
+  "shot_charge1": {
+   "y": 96,
+   "frames": 2
+  },
+  "shot_charge2": {
+   "y": 120,
+   "frames": 2
+  },
+  "shot_ice": {
+   "y": 144,
+   "frames": 2
+  },
+  "shot_fire": {
+   "y": 168,
+   "frames": 2
+  },
+  "shot_thunder": {
+   "y": 192,
+   "frames": 2
+  },
+  "muzzle": {
+   "y": 216,
+   "frames": 2
+  },
+  "charge_spark_cyan": {
+   "y": 240,
+   "frames": 3
+  },
+  "charge_spark_gold": {
+   "y": 264,
+   "frames": 3
+  },
+  "hit": {
+   "y": 288,
+   "frames": 4
+  },
+  "hit_ice": {
+   "y": 312,
+   "frames": 4
+  },
+  "dust": {
+   "y": 336,
+   "frames": 3
+  },
+  "explosion": {
+   "y": 360,
+   "frames": 5
+  },
+  "pickups_names": [
+   "omamori",
+   "tsuru",
+   "ramune"
+  ]
+ }
+}

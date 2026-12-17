@@ -1,0 +1,73 @@
+{
+ "cell": [
+  56,
+  52
+ ],
+ "anchorFeet": [
+  26,
+  51
+ ],
+ "screenScale": 2,
+ "hitboxArt": [
+  15,
+  27
+ ],
+ "gunArt": [
+  17,
+  15
+ ],
+ "animations": {
+  "idle": {
+   "row": 0,
+   "frames": 4
+  },
+  "run": {
+   "row": 1,
+   "frames": 6
+  },
+  "jump": {
+   "row": 2,
+   "frames": 2
+  },
+  "fall": {
+   "row": 3,
+   "frames": 2
+  },
+  "land": {
+   "row": 4,
+   "frames": 1
+  },
+  "shoot": {
+   "row": 5,
+   "frames": 2
+  },
+  "shoot_run": {
+   "row": 6,
+   "frames": 6
+  },
+  "shoot_air": {
+   "row": 7,
+   "frames": 2
+  },
+  "charge": {
+   "row": 8,
+   "frames": 2
+  },
+  "release": {
+   "row": 9,
+   "frames": 2
+  },
+  "hurt": {
+   "row": 10,
+   "frames": 2
+  },
+  "defeat": {
+   "row": 11,
+   "frames": 4
+  },
+  "victory": {
+   "row": 12,
+   "frames": 2
+  }
+ }
+}
